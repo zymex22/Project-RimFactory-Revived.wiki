@@ -1,16 +1,16 @@
 This Page describes how you should report issues to us.
 Following those instructions will allow us to assist you more effectively.
 
-* Bug Reports
-* Incompatibility's
-* Feature Requests
-* Performance Concerns
+* [Bug Reports](https://github.com/zymex22/Project-RimFactory-Revived/wiki/How-to-Report#bug-reports)
+* [Incompatibility's](https://github.com/zymex22/Project-RimFactory-Revived/wiki/How-to-Report#incompatibilitys)
+* [Feature Requests](https://github.com/zymex22/Project-RimFactory-Revived/wiki/How-to-Report#feature-requests)
+* [Performance Concerns](https://github.com/zymex22/Project-RimFactory-Revived/wiki/How-to-Report#performance-concerns)
 
 # Bug Reports
 A Bug Report should consist of the following Elements:
 * Description of the Issue
-* How to Reproduce it
-* a HugsLib Log
+* [How to Reproduce it](https://github.com/zymex22/Project-RimFactory-Revived/wiki/How-to-Report#how-to-reproduce-it)
+* [a HugsLib Log](https://github.com/zymex22/Project-RimFactory-Revived/wiki/How-to-Report#a-hugslib-log)
 
 ### Description of the Issue
 The Description should explain what the issue is.
@@ -26,8 +26,8 @@ Discussion](https://steamcommunity.com/workshop/filedetails/discussion/203397970
 Your report should include 
 * Name of the Incompatible Mod(s)
 * Description of the Incompatibility
-* _(if applicable)_ How to Reproduce it
-* a HugsLib Log
+* _(if applicable)_ [How to Reproduce it](https://github.com/zymex22/Project-RimFactory-Revived/wiki/How-to-Report#how-to-reproduce-it)
+* [a HugsLib Log](https://github.com/zymex22/Project-RimFactory-Revived/wiki/How-to-Report#a-hugslib-log)
 
 ### Name of the Incompatible Mod(s)
 Simply the name of the Incompatible Mod(s).
