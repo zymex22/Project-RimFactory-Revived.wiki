@@ -75,9 +75,11 @@ If you are able to reproduce the issue,
 Please provide **detailed** steps on how to do so.
 
 ### a HugsLib Log
-Yes we want a full HugsLib Log, as it paints a much better picture of your situation.
-To Obtain a HugsLib Log you need to have either [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962) or [Log Publisher from HugsLib
-](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404&searchtext=hugs+lib) installed.
+Yes we want a full HugsLib Log, as it paints a much better picture of your situation.<br>
+To Obtain a HugsLib Log you need one of the following mods installed:
+* [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962) **_(Upload broken ATM)_**
+* [Log Publisher from HugsLib
+](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404&searchtext=hugs+lib) **_(Upload working)_**
 
 _Please note that you should post the Log after observing the issue._
 
