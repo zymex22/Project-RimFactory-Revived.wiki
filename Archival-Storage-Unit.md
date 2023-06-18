@@ -7,11 +7,11 @@ It Intended Use Case is to store significant amounts of items without the Perfor
 ## Getting items In
 There are 2 methods to get Items into the `Archival Storage Unit`
 * Pawns hauling the items directly to it
-* via IO Ports using the Input mode
+* via [I/O Ports](https://github.com/zymex22/Project-RimFactory-Revived/wiki/I-O-Port#input-mode) using the Input mode
 
 ## Getting Items Out
 There are 3 methods to get Items out of the `Archival Storage Unit`
-* via IO Ports using the Output mode
+* via [I/O Ports](https://github.com/zymex22/Project-RimFactory-Revived/wiki/I-O-Port#output-mode) using the Output mode
 * via Pullers
 * via the GUI (dropping individual items)
 
