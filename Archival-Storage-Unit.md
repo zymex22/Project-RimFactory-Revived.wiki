@@ -15,6 +15,8 @@ There are 3 methods to get Items out of the `Archival Storage Unit`
 * via Pullers
 * via the GUI (dropping individual items)
 
+**Please note:** It is not possible for pawns to directly access the items stored in it. you must use on of the options outlined above.
+
 ## Other Notes
 The `Archival Storage Unit` has an Integrated Orbital Trade beacon, meaning all items inside can be Traded.
 Local trades with the items inside are also supported
