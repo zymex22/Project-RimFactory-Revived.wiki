@@ -1,5 +1,13 @@
 # I/O Port
 
+|   | Size | Health | Power | Research Prerequisites | Resource Cost |
+| - | ---- | ------ | ------------- | ---------------------- | ------------- |
+| <img src="https://github.com/zymex22/Project-RimFactory-Revived/raw/master/Textures/Storage/IO_Port.png?raw=true" width="32" height="32" /> | <div align="center">1x1</div> | <div align="center">100HP</div> | <div align="center">300W</div> | PRF Storage IO | <table frame="box" border="0" cellspacing="0" cellpadding="0"><tr><th>&nbsp;</th><th align="center">Qty</th><th align="left">Name</th></tr><tr><td><img src="https://rimworldwiki.com/images/d/d6/Advanced_component.png" width="16" alt="Component Spacer" /></td><td align="center">1</td><td align="left"><a href="https://rimworldwiki.com/wiki/Advanced_component">Component Spacer</a></td></tr><tr><td><img src="https://github.com/zymex22/Project-RimFactory-Revived/raw/master/Textures/Common/MachineFrameLarge.png?raw=true" width="16" alt="PRF Machine Frame III" /></td><td align="center">1</td><td align="left"><a href="https://github.com/zymex22/Project-RimFactory-Revived/wiki/Construction-and-Crafting-Resources#advanced-machine-frame">PRF Machine Frame III</a></td></tr><tr><td><img src="https://github.com/zymex22/Project-RimFactory-Revived/raw/master/Textures/Common/WeakAICore.png?raw=true" width="16" alt="PRF Electronic Chip I" /></td><td align="center">1</td><td align="left"><a href="https://github.com/zymex22/Project-RimFactory-Revived/wiki/Construction-and-Crafting-Resources#basic-ai-chip">PRF Electronic Chip I</a></td></tr></table> |
+
+An advanced connection port for the Digital Storage Unit. It can be set to input/output from any platform remotely within the map.
+
+
+
 ## Description
 The `I/O Port` is a building that can be used to interact with items stored in a `Digital Storage Unit` _(Including the Remigrated Varint)_ and the the [Archival Storage Unit](https://github.com/zymex22/Project-RimFactory-Revived/wiki/Archival-Storage-Unit).
 
