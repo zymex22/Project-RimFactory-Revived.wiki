@@ -77,9 +77,9 @@ Please provide **detailed** steps on how to do so.
 ### a HugsLib Log
 Yes we want a full HugsLib Log, as it paints a much better picture of your situation.<br>
 To Obtain a HugsLib Log you need one of the following mods installed:
-* [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962) **_(Upload broken ATM)_**
+* [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962)
 * [Log Publisher from HugsLib
-](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404&searchtext=hugs+lib) **_(Upload working)_**
+](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404&searchtext=hugs+lib)
 
 _Please note that you should post the Log after observing the issue._
 
