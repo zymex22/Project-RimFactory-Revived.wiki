@@ -11,6 +11,7 @@ A Bug Report should consist of the following Elements:
 * Description of the Issue
 * [How to Reproduce it](https://github.com/zymex22/Project-RimFactory-Revived/wiki/How-to-Report#how-to-reproduce-it)
 * [a HugsLib Log](https://github.com/zymex22/Project-RimFactory-Revived/wiki/How-to-Report#a-hugslib-log)
+* Did you try without any other mods than ours and reqs. ? and did that change the issue?
 
 ### Description of the Issue
 The Description should explain what the issue is.
